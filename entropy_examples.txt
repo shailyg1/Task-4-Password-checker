@@ -1,0 +1,35 @@
+password: length=8, pool=26, entropy=37.60 bits
+  online_100s: 2.088e+09 sec ≈ 6.622e+01 years
+  offline_gpu_1e9s: 2.088e+02 sec ≈ 6.622e-06 years
+  cluster_1e12s: 2.088e-01 sec ≈ 6.622e-09 years
+
+password123: length=11, pool=36, entropy=56.87 bits
+  online_100s: 1.316e+15 sec ≈ 4.174e+07 years
+  offline_gpu_1e9s: 1.316e+08 sec ≈ 4.174e+00 years
+  cluster_1e12s: 1.316e+05 sec ≈ 4.174e-03 years
+
+Password123: length=11, pool=62, entropy=65.50 bits
+  online_100s: 5.204e+17 sec ≈ 1.650e+10 years
+  offline_gpu_1e9s: 5.204e+10 sec ≈ 1.650e+03 years
+  cluster_1e12s: 5.204e+07 sec ≈ 1.650e+00 years
+
+P@ssw0rd2024!: length=13, pool=95, entropy=85.41 bits
+  online_100s: 5.133e+23 sec ≈ 1.628e+16 years
+  offline_gpu_1e9s: 5.133e+16 sec ≈ 1.628e+09 years
+  cluster_1e12s: 5.133e+13 sec ≈ 1.628e+06 years
+
+7wkoJsFO8QXdk6M7: length=16, pool=62, entropy=95.27 bits
+  online_100s: 4.767e+26 sec ≈ 1.512e+19 years
+  offline_gpu_1e9s: 4.767e+19 sec ≈ 1.512e+12 years
+  cluster_1e12s: 4.767e+16 sec ≈ 1.512e+09 years
+
+Sv5LxdTyNgYKNxwg: length=16, pool=62, entropy=95.27 bits
+  online_100s: 4.767e+26 sec ≈ 1.512e+19 years
+  offline_gpu_1e9s: 4.767e+19 sec ≈ 1.512e+12 years
+  cluster_1e12s: 4.767e+16 sec ≈ 1.512e+09 years
+
+revise's robocall unstuck suet: length=30, pool=7776, entropy=387.74 bits
+  online_100s: 5.281e+114 sec ≈ 1.674e+107 years
+  offline_gpu_1e9s: 5.281e+107 sec ≈ 1.674e+100 years
+  cluster_1e12s: 5.281e+104 sec ≈ 1.674e+97 years
+
